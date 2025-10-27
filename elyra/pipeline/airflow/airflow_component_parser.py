@@ -33,7 +33,7 @@ DEFAULT_VALUE = None
 DEFAULT_DESCRIPTION = ""
 
 
-class AirflowComponentParser(ComponentParser):
+class AirflowComponentParser():
     _file_types: List[str] = [".py"]
 
     component_platform: RuntimeProcessorType = RuntimeProcessorType.APACHE_AIRFLOW
